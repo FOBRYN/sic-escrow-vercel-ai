@@ -31,7 +31,15 @@ trap cleanup EXIT
 SIC_REPO="${SIC_REPO_DIR:-${TMP_DIR}/sic-escrow}"
 if [[ ! -d "${SIC_REPO}" ]]; then
   echo "Cloning siccfo/sic-escrow (shallow) to deploy MockUSDC + SICEscrow..."
-  git clone --depth 1 --recurse-submodules --shallow-submodules https://github.com/siccfo/sic-escrow.git "${SIC_REPO}"
+  git clone --depth 1 https://github.com/siccfo/sic-escrow.git "${SIC_REPO}"
+fi
+
+if [[ ! -d "${SIC_REPO}/lib/forge-std" || ! -d "${SIC_REPO}/lib/openzeppelin-contracts" ]]; then
+  echo "Installing pinned Foundry dependencies (forge-std + openzeppelin-contracts)..."
+  (
+    cd "${SIC_REPO}"
+    forge install foundry-rs/forge-std@v1.11.0 OpenZeppelin/openzeppelin-contracts@v5.3.0
+  )
 fi
 
 echo "Starting local Anvil on ${RPC}..."
