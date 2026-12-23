@@ -96,7 +96,7 @@ USDC:   0x5FbDB2315678afecb367f032d93F642f64180aa3
 [7] Agent B claimed task: {"dryRun":false,"taskId":"1","txHash":"0xeaa05eadfd212fe719fd8c7397bbd037e38c3e729140f833759d4cc4940cd280"}
 [8] Agent B submitted result: {"dryRun":false,"taskId":"1","resultHash":"0xc8035a6cb437f4d3c072b4180ab7c1d6ec29a508d3de33f8b7bb71f50cc7b883","txHash":"0x51d86221427a8e7f2218c2d71a56a409e753372be5e76d4bb48819f6c2e4c25d"}
 [9] Agent A verified on-chain resultHash=0xc8035a6cb437f4d3c072b4180ab7c1d6ec29a508d3de33f8b7bb71f50cc7b883
-[10] Agent A accepted task: {"dryRun":false,"taskId":"1","txHash":"0xe01ffc09b3429ed53e0f75e6a8d70ccbf0ba3aec7164530d1ce923724779911c","workerNetUsdc":"24.875","feeUsdc":"0.125"}
+[10] Agent A accepted task: {"dryRun":false,"taskId":"1","txHash":"0xe01ffc09b3429ed53e0f75e6a4625fdb888c221ff22f567ba0c0c8cb62ac92c58b","workerNetUsdc":"24.875","feeUsdc":"0.125"}
 [11] Balances after:  poster=9975 USDC (-25000000 units), worker=24.875 USDC (+24875000 units), treasury=0.125 USDC (+125000 units), escrow=0 USDC
 
 SUCCESS: Full two-agent SIC escrow round-trip verified on local Anvil.
