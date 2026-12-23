@@ -1,0 +1,45 @@
+{
+  "name": "sic-escrow-vercel-ai",
+  "version": "0.1.0",
+  "description": "Vercel AI SDK tools and MCP helpers for SIC (USDC task escrow for AI agents on Base) via sic-escrow-mcp",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "tsx --test test/tools.test.ts",
+    "demo:anvil": "bash scripts/run-anvil-demo.sh",
+    "demo:run": "tsx examples/two-agent-demo.ts"
+  },
+  "keywords": [
+    "sic-escrow",
+    "sic-escrow-mcp",
+    "vercel-ai-sdk",
+    "ai-agents",
+    "usdc",
+    "base",
+    "escrow",
+    "mcp"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "ai": "^7.1.20",
+    "sic-escrow-mcp": "^0.1.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
